@@ -1,0 +1,92 @@
+{
+  "merged_output.txt": {
+    "mtime": 1785286198.1606326,
+    "ast_hash": "8aafff7c472447c318a261b13b635100",
+    "semantic_hash": ""
+  },
+  "produtos.json": {
+    "mtime": 1785204768.4280095,
+    "ast_hash": "a7d08cdd059f5202856a2e8aa59cc582",
+    "semantic_hash": ""
+  },
+  "docs/00-VISAO-GERAL.md": {
+    "mtime": 1785287872.2841468,
+    "ast_hash": "04ee0fc5e6a63b9c17340ff31ac574d8",
+    "semantic_hash": ""
+  },
+  "docs/02-MODELS.md": {
+    "mtime": 1785287310.1713586,
+    "ast_hash": "44a4c433fc83f25007ae8363a7eabe5c",
+    "semantic_hash": ""
+  },
+  "docs/03-CONTROLLERS.md": {
+    "mtime": 1785287326.9293168,
+    "ast_hash": "e845c67bce04551de9510ffcd5d6a58a",
+    "semantic_hash": ""
+  },
+  "docs/04-ROUTES.md": {
+    "mtime": 1785287363.368492,
+    "ast_hash": "7d308e80f17271d112a1311fcdca0d77",
+    "semantic_hash": ""
+  },
+  "tabela_2.htm (1).html": {
+    "mtime": 1785193988.9323494,
+    "ast_hash": "699454860de11336801cc8a3fbe3eb45",
+    "semantic_hash": ""
+  },
+  "docs/05-AI-DRIVEN.md": {
+    "mtime": 1785287575.9389496,
+    "ast_hash": "1673ca32ae099555d4935d197256451c",
+    "semantic_hash": ""
+  },
+  "docs/06-CHUNKS.md": {
+    "mtime": 1785287594.1222541,
+    "ast_hash": "93ba0b2f2f724f1e5afc6d41bb57a8e0",
+    "semantic_hash": ""
+  },
+  "docs/07-SCRIPTS.md": {
+    "mtime": 1785287609.280874,
+    "ast_hash": "62b17459b94a1a41a3524a4f64c9e63e",
+    "semantic_hash": ""
+  },
+  "docs/08-SKILLS.md": {
+    "mtime": 1785287623.6932774,
+    "ast_hash": "d86b4d17d241b1500ca4247d9f7ba938",
+    "semantic_hash": ""
+  },
+  "docs/09-SERVICES.md": {
+    "mtime": 1785287771.4724498,
+    "ast_hash": "8518f00eedd135988b35b5243c05769f",
+    "semantic_hash": ""
+  },
+  "docs/10-PARSERS.md": {
+    "mtime": 1785287782.499418,
+    "ast_hash": "83012df7d5745795007d7f07f44e10bf",
+    "semantic_hash": ""
+  },
+  "docs/11-SCRAPERS.md": {
+    "mtime": 1785287793.443386,
+    "ast_hash": "e7aec62d1bb9f16df0f992f90b178d68",
+    "semantic_hash": ""
+  },
+  "docs/12-DATABASE.md": {
+    "mtime": 1785287805.5783503,
+    "ast_hash": "2d433fe68ea10277337d97b631dfd766",
+    "semantic_hash": ""
+  },
+  "docs/13-API.md": {
+    "mtime": 1785287815.71532,
+    "ast_hash": "189314ad9f46701182c9b9e119569abd",
+    "semantic_hash": ""
+  },
+  "docs/14-TESTES.md": {
+    "mtime": 1785287843.8942347,
+    "ast_hash": "79a3586f6a3b217382d945f0db532b6c",
+    "semantic_hash": ""
+  },
+  "docs/15-GIT-VSCODE.md": {
+    "mtime": 1785287860.5480819,
+    "ast_hash": "a83b7e18999a2eac12480179a6b29620",
+    "semantic_hash": ""
+  }
+}

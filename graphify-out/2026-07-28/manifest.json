@@ -1,0 +1,97 @@
+{
+  "merged_output.txt": {
+    "mtime": 1785286198.1606326,
+    "ast_hash": "8aafff7c472447c318a261b13b635100",
+    "semantic_hash": ""
+  },
+  "produtos.json": {
+    "mtime": 1785204768.4280095,
+    "ast_hash": "a7d08cdd059f5202856a2e8aa59cc582",
+    "semantic_hash": ""
+  },
+  "docs/00-VISAO-GERAL.md": {
+    "mtime": 1785287560.3819833,
+    "ast_hash": "8d10fc5037f4dd64148ed5a4d2d3c6a0",
+    "semantic_hash": ""
+  },
+  "docs/02-MODELS.md": {
+    "mtime": 1785287310.1713586,
+    "ast_hash": "44a4c433fc83f25007ae8363a7eabe5c",
+    "semantic_hash": ""
+  },
+  "docs/03-CONTROLLERS.md": {
+    "mtime": 1785287326.9293168,
+    "ast_hash": "e845c67bce04551de9510ffcd5d6a58a",
+    "semantic_hash": ""
+  },
+  "docs/04-ROUTES.md": {
+    "mtime": 1785287363.368492,
+    "ast_hash": "7d308e80f17271d112a1311fcdca0d77",
+    "semantic_hash": ""
+  },
+  "docs/05-SERVICES.md": {
+    "mtime": 1785287350.9793222,
+    "ast_hash": "8fab50487ba80e4cac5f398b67f210bb",
+    "semantic_hash": ""
+  },
+  "docs/06-PARSERS.md": {
+    "mtime": 1785287373.711297,
+    "ast_hash": "32ce0bb9097e891ce9e3d4fa72bd9ddf",
+    "semantic_hash": ""
+  },
+  "docs/07-SCRAPERS.md": {
+    "mtime": 1785287385.9812822,
+    "ast_hash": "08f99c258e383365337555064ae273d6",
+    "semantic_hash": ""
+  },
+  "docs/09-DATABASE.md": {
+    "mtime": 1785287400.824263,
+    "ast_hash": "4a026fffbf0a2b356b9b72c3158cd7df",
+    "semantic_hash": ""
+  },
+  "docs/10-API.md": {
+    "mtime": 1785287414.184348,
+    "ast_hash": "524c994d0ef6be28bdd586962fcbdb33",
+    "semantic_hash": ""
+  },
+  "docs/11-JOBS.md": {
+    "mtime": 1785287424.6872296,
+    "ast_hash": "7ccb1c08dcdfd422f748d2cd4a7b6639",
+    "semantic_hash": ""
+  },
+  "docs/12-EXEMPLOS.md": {
+    "mtime": 1785287436.7882116,
+    "ast_hash": "1572b0ca85aeda055e4c2bff04633616",
+    "semantic_hash": ""
+  },
+  "docs/13-MELHORIAS.md": {
+    "mtime": 1785287673.8977156,
+    "ast_hash": "577b0000a6f7d7f0aad79316a2d2c52a",
+    "semantic_hash": ""
+  },
+  "tabela_2.htm (1).html": {
+    "mtime": 1785193988.9323494,
+    "ast_hash": "699454860de11336801cc8a3fbe3eb45",
+    "semantic_hash": ""
+  },
+  "docs/05-AI-DRIVEN.md": {
+    "mtime": 1785287575.9389496,
+    "ast_hash": "1673ca32ae099555d4935d197256451c",
+    "semantic_hash": ""
+  },
+  "docs/06-CHUNKS.md": {
+    "mtime": 1785287594.1222541,
+    "ast_hash": "93ba0b2f2f724f1e5afc6d41bb57a8e0",
+    "semantic_hash": ""
+  },
+  "docs/07-SCRIPTS.md": {
+    "mtime": 1785287609.280874,
+    "ast_hash": "62b17459b94a1a41a3524a4f64c9e63e",
+    "semantic_hash": ""
+  },
+  "docs/08-SKILLS.md": {
+    "mtime": 1785287623.6932774,
+    "ast_hash": "d86b4d17d241b1500ca4247d9f7ba938",
+    "semantic_hash": ""
+  }
+}

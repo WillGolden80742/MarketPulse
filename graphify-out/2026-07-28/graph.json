@@ -1,0 +1,3830 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "00-VISAO-GERAL.md",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral",
+      "community": 3,
+      "norm_label": "00-visao-geral.md"
+    },
+    {
+      "label": "MarketPulse \u2014 Documentacao Completa (Ruby on Rails)",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_marketpulse_documentacao_completa_ruby_on_rails",
+      "community": 3,
+      "norm_label": "marketpulse \u2014 documentacao completa (ruby on rails)"
+    },
+    {
+      "label": "Visao Geral",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_visao_geral",
+      "community": 3,
+      "norm_label": "visao geral"
+    },
+    {
+      "label": "Principio Fundamental",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_principio_fundamental",
+      "community": 3,
+      "norm_label": "principio fundamental"
+    },
+    {
+      "label": "Estrutura Rails",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_estrutura_rails",
+      "community": 3,
+      "norm_label": "estrutura rails"
+    },
+    {
+      "label": "Principios Rails Aplicados",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L137",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_principios_rails_aplicados",
+      "community": 3,
+      "norm_label": "principios rails aplicados"
+    },
+    {
+      "label": "1. Convention over Configuration (CoC)",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L139",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_1_convention_over_configuration_coc",
+      "community": 3,
+      "norm_label": "1. convention over configuration (coc)"
+    },
+    {
+      "label": "2. MVC \u2014 Separacao de Responsabilidades",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L146",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_2_mvc_separacao_de_responsabilidades",
+      "community": 3,
+      "norm_label": "2. mvc \u2014 separacao de responsabilidades"
+    },
+    {
+      "label": "3. Fat Model, Skinny Controller",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L155",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_3_fat_model_skinny_controller",
+      "community": 3,
+      "norm_label": "3. fat model, skinny controller"
+    },
+    {
+      "label": "4. RESTful Routes",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L176",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_4_restful_routes",
+      "community": 3,
+      "norm_label": "4. restful routes"
+    },
+    {
+      "label": "Documentacao",
+      "file_type": "document",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L191",
+      "_origin": "ast",
+      "id": "docs_00_visao_geral_documentacao",
+      "community": 3,
+      "norm_label": "documentacao"
+    },
+    {
+      "label": "02-MODELS.md",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_02_models",
+      "community": 4,
+      "norm_label": "02-models.md"
+    },
+    {
+      "label": "Models \u2014 ActiveRecord e Regras de Negocio",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_02_models_models_activerecord_e_regras_de_negocio",
+      "community": 4,
+      "norm_label": "models \u2014 activerecord e regras de negocio"
+    },
+    {
+      "label": "Principio",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_02_models_principio",
+      "community": 4,
+      "norm_label": "principio"
+    },
+    {
+      "label": "Schema",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "docs_02_models_schema",
+      "community": 4,
+      "norm_label": "schema"
+    },
+    {
+      "label": "Tabela",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "docs_02_models_tabela",
+      "community": 4,
+      "norm_label": "tabela"
+    },
+    {
+      "label": "Datum",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L89",
+      "_origin": "ast",
+      "id": "docs_02_models_datum",
+      "community": 4,
+      "norm_label": "datum"
+    },
+    {
+      "label": "Tabela",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L230",
+      "_origin": "ast",
+      "id": "docs_02_models_tabela_230",
+      "community": 4,
+      "norm_label": "tabela"
+    },
+    {
+      "label": "Skill",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L253",
+      "_origin": "ast",
+      "id": "docs_02_models_skill",
+      "community": 4,
+      "norm_label": "skill"
+    },
+    {
+      "label": "ImportJob",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L279",
+      "_origin": "ast",
+      "id": "docs_02_models_importjob",
+      "community": 4,
+      "norm_label": "importjob"
+    },
+    {
+      "label": "EnrichmentCache",
+      "file_type": "document",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L318",
+      "_origin": "ast",
+      "id": "docs_02_models_enrichmentcache",
+      "community": 4,
+      "norm_label": "enrichmentcache"
+    },
+    {
+      "label": "03-CONTROLLERS.md",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_03_controllers",
+      "community": 5,
+      "norm_label": "03-controllers.md"
+    },
+    {
+      "label": "Controllers \u2014 Orquestracao HTTP",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_03_controllers_controllers_orquestracao_http",
+      "community": 5,
+      "norm_label": "controllers \u2014 orquestracao http"
+    },
+    {
+      "label": "ApplicationController",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_03_controllers_applicationcontroller",
+      "community": 5,
+      "norm_label": "applicationcontroller"
+    },
+    {
+      "label": "SchemasController",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "docs_03_controllers_schemascontroller",
+      "community": 5,
+      "norm_label": "schemascontroller"
+    },
+    {
+      "label": "DataController",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L71",
+      "_origin": "ast",
+      "id": "docs_03_controllers_datacontroller",
+      "community": 5,
+      "norm_label": "datacontroller"
+    },
+    {
+      "label": "ImportsController",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L162",
+      "_origin": "ast",
+      "id": "docs_03_controllers_importscontroller",
+      "community": 5,
+      "norm_label": "importscontroller"
+    },
+    {
+      "label": "EnrichmentsController",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L213",
+      "_origin": "ast",
+      "id": "docs_03_controllers_enrichmentscontroller",
+      "community": 5,
+      "norm_label": "enrichmentscontroller"
+    },
+    {
+      "label": "ChatsController",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L250",
+      "_origin": "ast",
+      "id": "docs_03_controllers_chatscontroller",
+      "community": 5,
+      "norm_label": "chatscontroller"
+    },
+    {
+      "label": "SkillsController",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L295",
+      "_origin": "ast",
+      "id": "docs_03_controllers_skillscontroller",
+      "community": 5,
+      "norm_label": "skillscontroller"
+    },
+    {
+      "label": "ConfigsController",
+      "file_type": "document",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L348",
+      "_origin": "ast",
+      "id": "docs_03_controllers_configscontroller",
+      "community": 5,
+      "norm_label": "configscontroller"
+    },
+    {
+      "label": "04-ROUTES.md",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_04_routes",
+      "community": 7,
+      "norm_label": "04-routes.md"
+    },
+    {
+      "label": "Routes \u2014 Mapa de Rotas",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_04_routes_routes_mapa_de_rotas",
+      "community": 7,
+      "norm_label": "routes \u2014 mapa de rotas"
+    },
+    {
+      "label": "Rotas Principais",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_04_routes_rotas_principais",
+      "community": 7,
+      "norm_label": "rotas principais"
+    },
+    {
+      "label": "Mapa Completo",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L53",
+      "_origin": "ast",
+      "id": "docs_04_routes_mapa_completo",
+      "community": 7,
+      "norm_label": "mapa completo"
+    },
+    {
+      "label": "Filtros Dinamicos",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L83",
+      "_origin": "ast",
+      "id": "docs_04_routes_filtros_dinamicos",
+      "community": 7,
+      "norm_label": "filtros dinamicos"
+    },
+    {
+      "label": "Formato das Respostas",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L112",
+      "_origin": "ast",
+      "id": "docs_04_routes_formato_das_respostas",
+      "community": 7,
+      "norm_label": "formato das respostas"
+    },
+    {
+      "label": "Lista de schemas",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L114",
+      "_origin": "ast",
+      "id": "docs_04_routes_lista_de_schemas",
+      "community": 7,
+      "norm_label": "lista de schemas"
+    },
+    {
+      "label": "Lista de dados",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L130",
+      "_origin": "ast",
+      "id": "docs_04_routes_lista_de_dados",
+      "community": 7,
+      "norm_label": "lista de dados"
+    },
+    {
+      "label": "Estatisticas",
+      "file_type": "document",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L149",
+      "_origin": "ast",
+      "id": "docs_04_routes_estatisticas",
+      "community": 7,
+      "norm_label": "estatisticas"
+    },
+    {
+      "label": "05-AI-DRIVEN.md",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven",
+      "community": 15,
+      "norm_label": "05-ai-driven.md"
+    },
+    {
+      "label": "AI-Driven \u2014 IA Decide o Schema",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "community": 15,
+      "norm_label": "ai-driven \u2014 ia decide o schema"
+    },
+    {
+      "label": "Conceito",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_conceito",
+      "community": 15,
+      "norm_label": "conceito"
+    },
+    {
+      "label": "Fluxo",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_fluxo",
+      "community": 15,
+      "norm_label": "fluxo"
+    },
+    {
+      "label": "Prompt para IA",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_prompt_para_ia",
+      "community": 15,
+      "norm_label": "prompt para ia"
+    },
+    {
+      "label": "Exemplo de Uso",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L102",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_exemplo_de_uso",
+      "community": 15,
+      "norm_label": "exemplo de uso"
+    },
+    {
+      "label": "Entrada: CSV com cabecalhos ruins",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L104",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_entrada_csv_com_cabecalhos_ruins",
+      "community": 15,
+      "norm_label": "entrada: csv com cabecalhos ruins"
+    },
+    {
+      "label": "IA Decidiu:",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L111",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_ia_decidiu",
+      "community": 15,
+      "norm_label": "ia decidiu:"
+    },
+    {
+      "label": "Para Arquivos Grandes (Chunks)",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L149",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_para_arquivos_grandes_chunks",
+      "community": 15,
+      "norm_label": "para arquivos grandes (chunks)"
+    },
+    {
+      "label": "IA com Liberdade",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L167",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_ia_com_liberdade",
+      "community": 15,
+      "norm_label": "ia com liberdade"
+    },
+    {
+      "label": "Exemplo: IA cria coluna calculada",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L178",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_exemplo_ia_cria_coluna_calculada",
+      "community": 15,
+      "norm_label": "exemplo: ia cria coluna calculada"
+    },
+    {
+      "label": "API",
+      "file_type": "document",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L197",
+      "_origin": "ast",
+      "id": "docs_05_ai_driven_api",
+      "community": 15,
+      "norm_label": "api"
+    },
+    {
+      "label": "05-SERVICES.md",
+      "file_type": "document",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_05_services",
+      "community": 8,
+      "norm_label": "05-services.md"
+    },
+    {
+      "label": "Services \u2014 Logica de Negocio",
+      "file_type": "document",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_05_services_services_logica_de_negocio",
+      "community": 8,
+      "norm_label": "services \u2014 logica de negocio"
+    },
+    {
+      "label": "Quando usar Service",
+      "file_type": "document",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_05_services_quando_usar_service",
+      "community": 8,
+      "norm_label": "quando usar service"
+    },
+    {
+      "label": "SchemaDetectorService",
+      "file_type": "document",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "docs_05_services_schemadetectorservice",
+      "community": 8,
+      "norm_label": "schemadetectorservice"
+    },
+    {
+      "label": "FileParserService",
+      "file_type": "document",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L206",
+      "_origin": "ast",
+      "id": "docs_05_services_fileparserservice",
+      "community": 8,
+      "norm_label": "fileparserservice"
+    },
+    {
+      "label": "EnricherService",
+      "file_type": "document",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L335",
+      "_origin": "ast",
+      "id": "docs_05_services_enricherservice",
+      "community": 8,
+      "norm_label": "enricherservice"
+    },
+    {
+      "label": "ChatAiService",
+      "file_type": "document",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L421",
+      "_origin": "ast",
+      "id": "docs_05_services_chataiservice",
+      "community": 8,
+      "norm_label": "chataiservice"
+    },
+    {
+      "label": "ActionParser e ActionExecutor",
+      "file_type": "document",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L494",
+      "_origin": "ast",
+      "id": "docs_05_services_actionparser_e_actionexecutor",
+      "community": 8,
+      "norm_label": "actionparser e actionexecutor"
+    },
+    {
+      "label": "06-CHUNKS.md",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_06_chunks",
+      "community": 16,
+      "norm_label": "06-chunks.md"
+    },
+    {
+      "label": "Chunks \u2014 Processamento de Arquivos Grandes",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_06_chunks_chunks_processamento_de_arquivos_grandes",
+      "community": 16,
+      "norm_label": "chunks \u2014 processamento de arquivos grandes"
+    },
+    {
+      "label": "Conceito",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_06_chunks_conceito",
+      "community": 16,
+      "norm_label": "conceito"
+    },
+    {
+      "label": "Quando usar Chunks",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "docs_06_chunks_quando_usar_chunks",
+      "community": 16,
+      "norm_label": "quando usar chunks"
+    },
+    {
+      "label": "lib/ai/chunk_splitter.rb",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "docs_06_chunks_lib_ai_chunk_splitter_rb",
+      "community": 16,
+      "norm_label": "lib/ai/chunk_splitter.rb"
+    },
+    {
+      "label": "Consolidacao de Schemas",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L103",
+      "_origin": "ast",
+      "id": "docs_06_chunks_consolidacao_de_schemas",
+      "community": 16,
+      "norm_label": "consolidacao de schemas"
+    },
+    {
+      "label": "Processamento em Background",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L136",
+      "_origin": "ast",
+      "id": "docs_06_chunks_processamento_em_background",
+      "community": 16,
+      "norm_label": "processamento em background"
+    },
+    {
+      "label": "Exemplo Visual",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L180",
+      "_origin": "ast",
+      "id": "docs_06_chunks_exemplo_visual",
+      "community": 16,
+      "norm_label": "exemplo visual"
+    },
+    {
+      "label": "Arquivo grande (1000 linhas):",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L182",
+      "_origin": "ast",
+      "id": "docs_06_chunks_arquivo_grande_1000_linhas",
+      "community": 16,
+      "norm_label": "arquivo grande (1000 linhas):"
+    },
+    {
+      "label": "Dividido em chunks de 30:",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L192",
+      "_origin": "ast",
+      "id": "docs_06_chunks_dividido_em_chunks_de_30",
+      "community": 16,
+      "norm_label": "dividido em chunks de 30:"
+    },
+    {
+      "label": "Consolidado:",
+      "file_type": "document",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L202",
+      "_origin": "ast",
+      "id": "docs_06_chunks_consolidado",
+      "community": 16,
+      "norm_label": "consolidado:"
+    },
+    {
+      "label": "06-PARSERS.md",
+      "file_type": "document",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_06_parsers",
+      "community": 11,
+      "norm_label": "06-parsers.md"
+    },
+    {
+      "label": "Parsers \u2014 Leitura de Arquivos",
+      "file_type": "document",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_06_parsers_parsers_leitura_de_arquivos",
+      "community": 11,
+      "norm_label": "parsers \u2014 leitura de arquivos"
+    },
+    {
+      "label": "lib/parsers/",
+      "file_type": "document",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_06_parsers_lib_parsers",
+      "community": 11,
+      "norm_label": "lib/parsers/"
+    },
+    {
+      "label": "CSV Parser",
+      "file_type": "document",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "docs_06_parsers_csv_parser",
+      "community": 11,
+      "norm_label": "csv parser"
+    },
+    {
+      "label": "JSON Parser",
+      "file_type": "document",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "docs_06_parsers_json_parser",
+      "community": 11,
+      "norm_label": "json parser"
+    },
+    {
+      "label": "HTML Parser",
+      "file_type": "document",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L114",
+      "_origin": "ast",
+      "id": "docs_06_parsers_html_parser",
+      "community": 11,
+      "norm_label": "html parser"
+    },
+    {
+      "label": "Text Parser",
+      "file_type": "document",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L165",
+      "_origin": "ast",
+      "id": "docs_06_parsers_text_parser",
+      "community": 11,
+      "norm_label": "text parser"
+    },
+    {
+      "label": "07-SCRAPERS.md",
+      "file_type": "document",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_07_scrapers",
+      "community": 9,
+      "norm_label": "07-scrapers.md"
+    },
+    {
+      "label": "Scrapers \u2014 Cadeia de Busca Multi-Fonte",
+      "file_type": "document",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_07_scrapers_scrapers_cadeia_de_busca_multi_fonte",
+      "community": 9,
+      "norm_label": "scrapers \u2014 cadeia de busca multi-fonte"
+    },
+    {
+      "label": "lib/scrapers/",
+      "file_type": "document",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_07_scrapers_lib_scrapers",
+      "community": 9,
+      "norm_label": "lib/scrapers/"
+    },
+    {
+      "label": "Chain Scraper (Cadeia de Fallback)",
+      "file_type": "document",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "docs_07_scrapers_chain_scraper_cadeia_de_fallback",
+      "community": 9,
+      "norm_label": "chain scraper (cadeia de fallback)"
+    },
+    {
+      "label": "SerpAPI Scraper",
+      "file_type": "document",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "docs_07_scrapers_serpapi_scraper",
+      "community": 9,
+      "norm_label": "serpapi scraper"
+    },
+    {
+      "label": "Kabum Scraper",
+      "file_type": "document",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L86",
+      "_origin": "ast",
+      "id": "docs_07_scrapers_kabum_scraper",
+      "community": 9,
+      "norm_label": "kabum scraper"
+    },
+    {
+      "label": "Mercado Livre Scraper",
+      "file_type": "document",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L124",
+      "_origin": "ast",
+      "id": "docs_07_scrapers_mercado_livre_scraper",
+      "community": 9,
+      "norm_label": "mercado livre scraper"
+    },
+    {
+      "label": "Amazon Scraper",
+      "file_type": "document",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L174",
+      "_origin": "ast",
+      "id": "docs_07_scrapers_amazon_scraper",
+      "community": 9,
+      "norm_label": "amazon scraper"
+    },
+    {
+      "label": "07-SCRIPTS.md",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_07_scripts",
+      "community": 17,
+      "norm_label": "07-scripts.md"
+    },
+    {
+      "label": "Scripts \u2014 Geracao e Execucao",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_07_scripts_scripts_geracao_e_execucao",
+      "community": 17,
+      "norm_label": "scripts \u2014 geracao e execucao"
+    },
+    {
+      "label": "Conceito",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_07_scripts_conceito",
+      "community": 17,
+      "norm_label": "conceito"
+    },
+    {
+      "label": "lib/ai/script_generator.rb",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "docs_07_scripts_lib_ai_script_generator_rb",
+      "community": 17,
+      "norm_label": "lib/ai/script_generator.rb"
+    },
+    {
+      "label": "Exemplo de Script Gerado",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "docs_07_scripts_exemplo_de_script_gerado",
+      "community": 17,
+      "norm_label": "exemplo de script gerado"
+    },
+    {
+      "label": "IA gera para CSV de produtos:",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L68",
+      "_origin": "ast",
+      "id": "docs_07_scripts_ia_gera_para_csv_de_produtos",
+      "community": 17,
+      "norm_label": "ia gera para csv de produtos:"
+    },
+    {
+      "label": "Extracao de Scripts para HTML",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L106",
+      "_origin": "ast",
+      "id": "docs_07_scripts_extracao_de_scripts_para_html",
+      "community": 17,
+      "norm_label": "extracao de scripts para html"
+    },
+    {
+      "label": "Extracao de JSON Aninhado",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L149",
+      "_origin": "ast",
+      "id": "docs_07_scripts_extracao_de_json_aninhado",
+      "community": 17,
+      "norm_label": "extracao de json aninhado"
+    },
+    {
+      "label": "Execucao de Scripts",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L193",
+      "_origin": "ast",
+      "id": "docs_07_scripts_execucao_de_scripts",
+      "community": 17,
+      "norm_label": "execucao de scripts"
+    },
+    {
+      "label": "API",
+      "file_type": "document",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L222",
+      "_origin": "ast",
+      "id": "docs_07_scripts_api",
+      "community": 17,
+      "norm_label": "api"
+    },
+    {
+      "label": "08-SKILLS.md",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_08_skills",
+      "community": 14,
+      "norm_label": "08-skills.md"
+    },
+    {
+      "label": "Skills \u2014 Scripts Reutilizaveis",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_08_skills_skills_scripts_reutilizaveis",
+      "community": 14,
+      "norm_label": "skills \u2014 scripts reutilizaveis"
+    },
+    {
+      "label": "Conceito",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_08_skills_conceito",
+      "community": 14,
+      "norm_label": "conceito"
+    },
+    {
+      "label": "Fluxo",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "docs_08_skills_fluxo",
+      "community": 14,
+      "norm_label": "fluxo"
+    },
+    {
+      "label": "db/migrate/006_create_extraction_scripts.rb",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "docs_08_skills_db_migrate_006_create_extraction_scripts_rb",
+      "community": 14,
+      "norm_label": "db/migrate/006_create_extraction_scripts.rb"
+    },
+    {
+      "label": "app/models/extraction_script.rb",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L67",
+      "_origin": "ast",
+      "id": "docs_08_skills_app_models_extraction_script_rb",
+      "community": 14,
+      "norm_label": "app/models/extraction_script.rb"
+    },
+    {
+      "label": "app/models/skill.rb (atualizado)",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L107",
+      "_origin": "ast",
+      "id": "docs_08_skills_app_models_skill_rb_atualizado",
+      "community": 14,
+      "norm_label": "app/models/skill.rb (atualizado)"
+    },
+    {
+      "label": "app/services/ai_script_generator.rb (atualizado)",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L143",
+      "_origin": "ast",
+      "id": "docs_08_skills_app_services_ai_script_generator_rb_atualizado",
+      "community": 14,
+      "norm_label": "app/services/ai_script_generator.rb (atualizado)"
+    },
+    {
+      "label": "Reaproveitamento",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L173",
+      "_origin": "ast",
+      "id": "docs_08_skills_reaproveitamento",
+      "community": 14,
+      "norm_label": "reaproveitamento"
+    },
+    {
+      "label": "Cenario 1: Mesmo formato",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L175",
+      "_origin": "ast",
+      "id": "docs_08_skills_cenario_1_mesmo_formato",
+      "community": 14,
+      "norm_label": "cenario 1: mesmo formato"
+    },
+    {
+      "label": "Cenario 2: Formato parecido",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L186",
+      "_origin": "ast",
+      "id": "docs_08_skills_cenario_2_formato_parecido",
+      "community": 14,
+      "norm_label": "cenario 2: formato parecido"
+    },
+    {
+      "label": "Cenario 3: Formato novo",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L195",
+      "_origin": "ast",
+      "id": "docs_08_skills_cenario_3_formato_novo",
+      "community": 14,
+      "norm_label": "cenario 3: formato novo"
+    },
+    {
+      "label": "API",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L206",
+      "_origin": "ast",
+      "id": "docs_08_skills_api",
+      "community": 14,
+      "norm_label": "api"
+    },
+    {
+      "label": "Beneficios",
+      "file_type": "document",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L238",
+      "_origin": "ast",
+      "id": "docs_08_skills_beneficios",
+      "community": 14,
+      "norm_label": "beneficios"
+    },
+    {
+      "label": "09-DATABASE.md",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_09_database",
+      "community": 6,
+      "norm_label": "09-database.md"
+    },
+    {
+      "label": "Database \u2014 Migracoes e Schema",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_09_database_database_migracoes_e_schema",
+      "community": 6,
+      "norm_label": "database \u2014 migracoes e schema"
+    },
+    {
+      "label": "database.yml",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_09_database_database_yml",
+      "community": 6,
+      "norm_label": "database.yml"
+    },
+    {
+      "label": "Migracao 001: schemas",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "docs_09_database_migracao_001_schemas",
+      "community": 6,
+      "norm_label": "migracao 001: schemas"
+    },
+    {
+      "label": "Migracao 002: data",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "docs_09_database_migracao_002_data",
+      "community": 6,
+      "norm_label": "migracao 002: data"
+    },
+    {
+      "label": "Migracao 003: skills",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L74",
+      "_origin": "ast",
+      "id": "docs_09_database_migracao_003_skills",
+      "community": 6,
+      "norm_label": "migracao 003: skills"
+    },
+    {
+      "label": "Migracao 004: import_jobs",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "docs_09_database_migracao_004_import_jobs",
+      "community": 6,
+      "norm_label": "migracao 004: import_jobs"
+    },
+    {
+      "label": "Migracao 005: enrichment_caches",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L122",
+      "_origin": "ast",
+      "id": "docs_09_database_migracao_005_enrichment_caches",
+      "community": 6,
+      "norm_label": "migracao 005: enrichment_caches"
+    },
+    {
+      "label": "seeds.rb",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L146",
+      "_origin": "ast",
+      "id": "docs_09_database_seeds_rb",
+      "community": 6,
+      "norm_label": "seeds.rb"
+    },
+    {
+      "label": "schema.rb",
+      "file_type": "document",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L184",
+      "_origin": "ast",
+      "id": "docs_09_database_schema_rb",
+      "community": 6,
+      "norm_label": "schema.rb"
+    },
+    {
+      "label": "10-API.md",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_10_api",
+      "community": 1,
+      "norm_label": "10-api.md"
+    },
+    {
+      "label": "API \u2014 Documentacao Completa",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_10_api_api_documentacao_completa",
+      "community": 1,
+      "norm_label": "api \u2014 documentacao completa"
+    },
+    {
+      "label": "Base URL",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_10_api_base_url",
+      "community": 1,
+      "norm_label": "base url"
+    },
+    {
+      "label": "Schemas",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "docs_10_api_schemas",
+      "community": 1,
+      "norm_label": "schemas"
+    },
+    {
+      "label": "Listar schemas",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "docs_10_api_listar_schemas",
+      "community": 1,
+      "norm_label": "listar schemas"
+    },
+    {
+      "label": "Mostrar schema",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "docs_10_api_mostrar_schema",
+      "community": 1,
+      "norm_label": "mostrar schema"
+    },
+    {
+      "label": "Deletar schema",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "docs_10_api_deletar_schema",
+      "community": 1,
+      "norm_label": "deletar schema"
+    },
+    {
+      "label": "Dados",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "docs_10_api_dados",
+      "community": 12,
+      "norm_label": "dados"
+    },
+    {
+      "label": "Listar dados",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L58",
+      "_origin": "ast",
+      "id": "docs_10_api_listar_dados",
+      "community": 12,
+      "norm_label": "listar dados"
+    },
+    {
+      "label": "Mostrar registro",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L85",
+      "_origin": "ast",
+      "id": "docs_10_api_mostrar_registro",
+      "community": 12,
+      "norm_label": "mostrar registro"
+    },
+    {
+      "label": "Criar registro",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L91",
+      "_origin": "ast",
+      "id": "docs_10_api_criar_registro",
+      "community": 12,
+      "norm_label": "criar registro"
+    },
+    {
+      "label": "Atualizar registro",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L107",
+      "_origin": "ast",
+      "id": "docs_10_api_atualizar_registro",
+      "community": 12,
+      "norm_label": "atualizar registro"
+    },
+    {
+      "label": "Deletar registro",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L120",
+      "_origin": "ast",
+      "id": "docs_10_api_deletar_registro",
+      "community": 12,
+      "norm_label": "deletar registro"
+    },
+    {
+      "label": "Estatisticas",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L126",
+      "_origin": "ast",
+      "id": "docs_10_api_estatisticas",
+      "community": 12,
+      "norm_label": "estatisticas"
+    },
+    {
+      "label": "Importacao",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L160",
+      "_origin": "ast",
+      "id": "docs_10_api_importacao",
+      "community": 1,
+      "norm_label": "importacao"
+    },
+    {
+      "label": "Importar arquivo",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L162",
+      "_origin": "ast",
+      "id": "docs_10_api_importar_arquivo",
+      "community": 1,
+      "norm_label": "importar arquivo"
+    },
+    {
+      "label": "Preview",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L179",
+      "_origin": "ast",
+      "id": "docs_10_api_preview",
+      "community": 1,
+      "norm_label": "preview"
+    },
+    {
+      "label": "Enriquecimento",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L204",
+      "_origin": "ast",
+      "id": "docs_10_api_enriquecimento",
+      "community": 1,
+      "norm_label": "enriquecimento"
+    },
+    {
+      "label": "Enriquecer por lote",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L206",
+      "_origin": "ast",
+      "id": "docs_10_api_enriquecer_por_lote",
+      "community": 1,
+      "norm_label": "enriquecer por lote"
+    },
+    {
+      "label": "Status do enriquecimento",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L212",
+      "_origin": "ast",
+      "id": "docs_10_api_status_do_enriquecimento",
+      "community": 1,
+      "norm_label": "status do enriquecimento"
+    },
+    {
+      "label": "Skills",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L231",
+      "_origin": "ast",
+      "id": "docs_10_api_skills",
+      "community": 13,
+      "norm_label": "skills"
+    },
+    {
+      "label": "Listar skills",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L233",
+      "_origin": "ast",
+      "id": "docs_10_api_listar_skills",
+      "community": 13,
+      "norm_label": "listar skills"
+    },
+    {
+      "label": "Buscar skills",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L239",
+      "_origin": "ast",
+      "id": "docs_10_api_buscar_skills",
+      "community": 13,
+      "norm_label": "buscar skills"
+    },
+    {
+      "label": "Criar skill",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L245",
+      "_origin": "ast",
+      "id": "docs_10_api_criar_skill",
+      "community": 13,
+      "norm_label": "criar skill"
+    },
+    {
+      "label": "Atualizar skill",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L259",
+      "_origin": "ast",
+      "id": "docs_10_api_atualizar_skill",
+      "community": 13,
+      "norm_label": "atualizar skill"
+    },
+    {
+      "label": "Deletar skill",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L265",
+      "_origin": "ast",
+      "id": "docs_10_api_deletar_skill",
+      "community": 13,
+      "norm_label": "deletar skill"
+    },
+    {
+      "label": "Chat",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L273",
+      "_origin": "ast",
+      "id": "docs_10_api_chat",
+      "community": 1,
+      "norm_label": "chat"
+    },
+    {
+      "label": "Enviar mensagem",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L275",
+      "_origin": "ast",
+      "id": "docs_10_api_enviar_mensagem",
+      "community": 1,
+      "norm_label": "enviar mensagem"
+    },
+    {
+      "label": "Com acao",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L296",
+      "_origin": "ast",
+      "id": "docs_10_api_com_acao",
+      "community": 1,
+      "norm_label": "com acao"
+    },
+    {
+      "label": "Config",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L322",
+      "_origin": "ast",
+      "id": "docs_10_api_config",
+      "community": 1,
+      "norm_label": "config"
+    },
+    {
+      "label": "Providers",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L324",
+      "_origin": "ast",
+      "id": "docs_10_api_providers",
+      "community": 1,
+      "norm_label": "providers"
+    },
+    {
+      "label": "SerpAPI",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L331",
+      "_origin": "ast",
+      "id": "docs_10_api_serpapi",
+      "community": 1,
+      "norm_label": "serpapi"
+    },
+    {
+      "label": "Erros",
+      "file_type": "document",
+      "source_file": "docs/10-API.md",
+      "source_location": "L340",
+      "_origin": "ast",
+      "id": "docs_10_api_erros",
+      "community": 1,
+      "norm_label": "erros"
+    },
+    {
+      "label": "11-JOBS.md",
+      "file_type": "document",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_11_jobs",
+      "community": 10,
+      "norm_label": "11-jobs.md"
+    },
+    {
+      "label": "Jobs \u2014 Background Processing",
+      "file_type": "document",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_11_jobs_jobs_background_processing",
+      "community": 10,
+      "norm_label": "jobs \u2014 background processing"
+    },
+    {
+      "label": "Estrutura",
+      "file_type": "document",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_11_jobs_estrutura",
+      "community": 10,
+      "norm_label": "estrutura"
+    },
+    {
+      "label": "ImportJob",
+      "file_type": "document",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "docs_11_jobs_importjob",
+      "community": 10,
+      "norm_label": "importjob"
+    },
+    {
+      "label": "EnrichmentJob",
+      "file_type": "document",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "docs_11_jobs_enrichmentjob",
+      "community": 10,
+      "norm_label": "enrichmentjob"
+    },
+    {
+      "label": "Workers (Sidekiq)",
+      "file_type": "document",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L70",
+      "_origin": "ast",
+      "id": "docs_11_jobs_workers_sidekiq",
+      "community": 10,
+      "norm_label": "workers (sidekiq)"
+    },
+    {
+      "label": "Config Sidekiq",
+      "file_type": "document",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L92",
+      "_origin": "ast",
+      "id": "docs_11_jobs_config_sidekiq",
+      "community": 10,
+      "norm_label": "config sidekiq"
+    },
+    {
+      "label": "Uso",
+      "file_type": "document",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L105",
+      "_origin": "ast",
+      "id": "docs_11_jobs_uso",
+      "community": 10,
+      "norm_label": "uso"
+    },
+    {
+      "label": "12-EXEMPLOS.md",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_12_exemplos",
+      "community": 0,
+      "norm_label": "12-exemplos.md"
+    },
+    {
+      "label": "Exemplos de Uso",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_exemplos_de_uso",
+      "community": 0,
+      "norm_label": "exemplos de uso"
+    },
+    {
+      "label": "1. Importar JSON",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_1_importar_json",
+      "community": 0,
+      "norm_label": "1. importar json"
+    },
+    {
+      "label": "Arquivo: produtos.json",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_arquivo_produtos_json",
+      "community": 0,
+      "norm_label": "arquivo: produtos.json"
+    },
+    {
+      "label": "Importar via API",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_importar_via_api",
+      "community": 0,
+      "norm_label": "importar via api"
+    },
+    {
+      "label": "Consultar dados",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_consultar_dados",
+      "community": 0,
+      "norm_label": "consultar dados"
+    },
+    {
+      "label": "2. Importar CSV",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_2_importar_csv",
+      "community": 0,
+      "norm_label": "2. importar csv"
+    },
+    {
+      "label": "Arquivo: produtos.csv",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_arquivo_produtos_csv",
+      "community": 0,
+      "norm_label": "arquivo: produtos.csv"
+    },
+    {
+      "label": "Importar via API",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L53",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_importar_via_api_53",
+      "community": 0,
+      "norm_label": "importar via api"
+    },
+    {
+      "label": "Preview antes de importar",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_preview_antes_de_importar",
+      "community": 0,
+      "norm_label": "preview antes de importar"
+    },
+    {
+      "label": "3. Importar HTML",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L86",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_3_importar_html",
+      "community": 0,
+      "norm_label": "3. importar html"
+    },
+    {
+      "label": "Arquivo: tabela.html",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L88",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_arquivo_tabela_html",
+      "community": 0,
+      "norm_label": "arquivo: tabela.html"
+    },
+    {
+      "label": "Importar",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L101",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_importar",
+      "community": 0,
+      "norm_label": "importar"
+    },
+    {
+      "label": "4. Importar Texto",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L110",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_4_importar_texto",
+      "community": 0,
+      "norm_label": "4. importar texto"
+    },
+    {
+      "label": "Arquivo: dados.txt",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L112",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_arquivo_dados_txt",
+      "community": 0,
+      "norm_label": "arquivo: dados.txt"
+    },
+    {
+      "label": "Importar",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L119",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_importar_119",
+      "community": 0,
+      "norm_label": "importar"
+    },
+    {
+      "label": "5. Enriquecer Dados",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L128",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_5_enriquecer_dados",
+      "community": 0,
+      "norm_label": "5. enriquecer dados"
+    },
+    {
+      "label": "6. Usar Chat IA",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L140",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_6_usar_chat_ia",
+      "community": 0,
+      "norm_label": "6. usar chat ia"
+    },
+    {
+      "label": "Com filtro",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L156",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_com_filtro",
+      "community": 0,
+      "norm_label": "com filtro"
+    },
+    {
+      "label": "7. CRUD de Dados",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L177",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_7_crud_de_dados",
+      "community": 0,
+      "norm_label": "7. crud de dados"
+    },
+    {
+      "label": "8. Exportar Dados",
+      "file_type": "document",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L196",
+      "_origin": "ast",
+      "id": "docs_12_exemplos_8_exportar_dados",
+      "community": 0,
+      "norm_label": "8. exportar dados"
+    },
+    {
+      "label": "13-MELHORIAS.md",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_13_melhorias",
+      "community": 2,
+      "norm_label": "13-melhorias.md"
+    },
+    {
+      "label": "Melhorias, Estrutura do Projeto e Design",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_melhorias_estrutura_do_projeto_e_design",
+      "community": 2,
+      "norm_label": "melhorias, estrutura do projeto e design"
+    },
+    {
+      "label": "Estrutura Completa do Projeto",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_estrutura_completa_do_projeto",
+      "community": 2,
+      "norm_label": "estrutura completa do projeto"
+    },
+    {
+      "label": "Design Inspirado no Excel",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L154",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_design_inspirado_no_excel",
+      "community": 2,
+      "norm_label": "design inspirado no excel"
+    },
+    {
+      "label": "Principios de Design",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L156",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_principios_de_design",
+      "community": 2,
+      "norm_label": "principios de design"
+    },
+    {
+      "label": "Paleta de Cores (Excel-inspired)",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L171",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_paleta_de_cores_excel_inspired",
+      "community": 2,
+      "norm_label": "paleta de cores (excel-inspired)"
+    },
+    {
+      "label": "Componentes de UI",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L205",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_componentes_de_ui",
+      "community": 2,
+      "norm_label": "componentes de ui"
+    },
+    {
+      "label": "Toolbar (Estilo Excel Ribbon)",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L207",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_toolbar_estilo_excel_ribbon",
+      "community": 2,
+      "norm_label": "toolbar (estilo excel ribbon)"
+    },
+    {
+      "label": "Tabela (Estilo Excel)",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L282",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_tabela_estilo_excel",
+      "community": 2,
+      "norm_label": "tabela (estilo excel)"
+    },
+    {
+      "label": "MDI Icons",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L382",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_mdi_icons",
+      "community": 2,
+      "norm_label": "mdi icons"
+    },
+    {
+      "label": "Instalacao",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L384",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_instalacao",
+      "community": 2,
+      "norm_label": "instalacao"
+    },
+    {
+      "label": "Uso no HTML",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L396",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_uso_no_html",
+      "community": 2,
+      "norm_label": "uso no html"
+    },
+    {
+      "label": "Icones Principais",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L410",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_icones_principais",
+      "community": 2,
+      "norm_label": "icones principais"
+    },
+    {
+      "label": "CSS dos Icones",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L436",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_css_dos_icones",
+      "community": 2,
+      "norm_label": "css dos icones"
+    },
+    {
+      "label": "CSS do Tema Excel",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L471",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_css_do_tema_excel",
+      "community": 2,
+      "norm_label": "css do tema excel"
+    },
+    {
+      "label": "Comandos Para Comecar",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L644",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_comandos_para_comecar",
+      "community": 2,
+      "norm_label": "comandos para comecar"
+    },
+    {
+      "label": "Decisoes de Arquitetura",
+      "file_type": "document",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L688",
+      "_origin": "ast",
+      "id": "docs_13_melhorias_decisoes_de_arquitetura",
+      "community": 2,
+      "norm_label": "decisoes de arquitetura"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral",
+      "target": "docs_00_visao_geral_marketpulse_documentacao_completa_ruby_on_rails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L191",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_marketpulse_documentacao_completa_ruby_on_rails",
+      "target": "docs_00_visao_geral_documentacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_marketpulse_documentacao_completa_ruby_on_rails",
+      "target": "docs_00_visao_geral_estrutura_rails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_marketpulse_documentacao_completa_ruby_on_rails",
+      "target": "docs_00_visao_geral_principio_fundamental",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L137",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_marketpulse_documentacao_completa_ruby_on_rails",
+      "target": "docs_00_visao_geral_principios_rails_aplicados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_marketpulse_documentacao_completa_ruby_on_rails",
+      "target": "docs_00_visao_geral_visao_geral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L139",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_principios_rails_aplicados",
+      "target": "docs_00_visao_geral_1_convention_over_configuration_coc",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_principios_rails_aplicados",
+      "target": "docs_00_visao_geral_2_mvc_separacao_de_responsabilidades",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L155",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_principios_rails_aplicados",
+      "target": "docs_00_visao_geral_3_fat_model_skinny_controller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/00-VISAO-GERAL.md",
+      "source_location": "L176",
+      "weight": 1.0,
+      "source": "docs_00_visao_geral_principios_rails_aplicados",
+      "target": "docs_00_visao_geral_4_restful_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_02_models",
+      "target": "docs_02_models_models_activerecord_e_regras_de_negocio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "docs_02_models_models_activerecord_e_regras_de_negocio",
+      "target": "docs_02_models_datum",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L318",
+      "weight": 1.0,
+      "source": "docs_02_models_models_activerecord_e_regras_de_negocio",
+      "target": "docs_02_models_enrichmentcache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L279",
+      "weight": 1.0,
+      "source": "docs_02_models_models_activerecord_e_regras_de_negocio",
+      "target": "docs_02_models_importjob",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_02_models_models_activerecord_e_regras_de_negocio",
+      "target": "docs_02_models_principio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "docs_02_models_models_activerecord_e_regras_de_negocio",
+      "target": "docs_02_models_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L253",
+      "weight": 1.0,
+      "source": "docs_02_models_models_activerecord_e_regras_de_negocio",
+      "target": "docs_02_models_skill",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "docs_02_models_schema",
+      "target": "docs_02_models_tabela",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/02-MODELS.md",
+      "source_location": "L230",
+      "weight": 1.0,
+      "source": "docs_02_models_datum",
+      "target": "docs_02_models_tabela_230",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_03_controllers",
+      "target": "docs_03_controllers_controllers_orquestracao_http",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_03_controllers_controllers_orquestracao_http",
+      "target": "docs_03_controllers_applicationcontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L250",
+      "weight": 1.0,
+      "source": "docs_03_controllers_controllers_orquestracao_http",
+      "target": "docs_03_controllers_chatscontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L348",
+      "weight": 1.0,
+      "source": "docs_03_controllers_controllers_orquestracao_http",
+      "target": "docs_03_controllers_configscontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "docs_03_controllers_controllers_orquestracao_http",
+      "target": "docs_03_controllers_datacontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L213",
+      "weight": 1.0,
+      "source": "docs_03_controllers_controllers_orquestracao_http",
+      "target": "docs_03_controllers_enrichmentscontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "docs_03_controllers_controllers_orquestracao_http",
+      "target": "docs_03_controllers_importscontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "docs_03_controllers_controllers_orquestracao_http",
+      "target": "docs_03_controllers_schemascontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/03-CONTROLLERS.md",
+      "source_location": "L295",
+      "weight": 1.0,
+      "source": "docs_03_controllers_controllers_orquestracao_http",
+      "target": "docs_03_controllers_skillscontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_04_routes",
+      "target": "docs_04_routes_routes_mapa_de_rotas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "docs_04_routes_routes_mapa_de_rotas",
+      "target": "docs_04_routes_filtros_dinamicos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "docs_04_routes_routes_mapa_de_rotas",
+      "target": "docs_04_routes_formato_das_respostas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "docs_04_routes_routes_mapa_de_rotas",
+      "target": "docs_04_routes_mapa_completo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_04_routes_routes_mapa_de_rotas",
+      "target": "docs_04_routes_rotas_principais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "docs_04_routes_formato_das_respostas",
+      "target": "docs_04_routes_estatisticas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L130",
+      "weight": 1.0,
+      "source": "docs_04_routes_formato_das_respostas",
+      "target": "docs_04_routes_lista_de_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/04-ROUTES.md",
+      "source_location": "L114",
+      "weight": 1.0,
+      "source": "docs_04_routes_formato_das_respostas",
+      "target": "docs_04_routes_lista_de_schemas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven",
+      "target": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L197",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "target": "docs_05_ai_driven_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "target": "docs_05_ai_driven_conceito",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "target": "docs_05_ai_driven_exemplo_de_uso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "target": "docs_05_ai_driven_fluxo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L167",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "target": "docs_05_ai_driven_ia_com_liberdade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "target": "docs_05_ai_driven_para_arquivos_grandes_chunks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_ai_driven_ia_decide_o_schema",
+      "target": "docs_05_ai_driven_prompt_para_ia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_exemplo_de_uso",
+      "target": "docs_05_ai_driven_entrada_csv_com_cabecalhos_ruins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_exemplo_de_uso",
+      "target": "docs_05_ai_driven_ia_decidiu",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-AI-DRIVEN.md",
+      "source_location": "L178",
+      "weight": 1.0,
+      "source": "docs_05_ai_driven_ia_com_liberdade",
+      "target": "docs_05_ai_driven_exemplo_ia_cria_coluna_calculada",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_05_services",
+      "target": "docs_05_services_services_logica_de_negocio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L494",
+      "weight": 1.0,
+      "source": "docs_05_services_services_logica_de_negocio",
+      "target": "docs_05_services_actionparser_e_actionexecutor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "source": "docs_05_services_services_logica_de_negocio",
+      "target": "docs_05_services_chataiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L335",
+      "weight": 1.0,
+      "source": "docs_05_services_services_logica_de_negocio",
+      "target": "docs_05_services_enricherservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L206",
+      "weight": 1.0,
+      "source": "docs_05_services_services_logica_de_negocio",
+      "target": "docs_05_services_fileparserservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_05_services_services_logica_de_negocio",
+      "target": "docs_05_services_quando_usar_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/05-SERVICES.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "docs_05_services_services_logica_de_negocio",
+      "target": "docs_05_services_schemadetectorservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_06_chunks",
+      "target": "docs_06_chunks_chunks_processamento_de_arquivos_grandes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_06_chunks_chunks_processamento_de_arquivos_grandes",
+      "target": "docs_06_chunks_conceito",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "docs_06_chunks_chunks_processamento_de_arquivos_grandes",
+      "target": "docs_06_chunks_consolidacao_de_schemas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L180",
+      "weight": 1.0,
+      "source": "docs_06_chunks_chunks_processamento_de_arquivos_grandes",
+      "target": "docs_06_chunks_exemplo_visual",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "docs_06_chunks_chunks_processamento_de_arquivos_grandes",
+      "target": "docs_06_chunks_lib_ai_chunk_splitter_rb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "docs_06_chunks_chunks_processamento_de_arquivos_grandes",
+      "target": "docs_06_chunks_processamento_em_background",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "docs_06_chunks_chunks_processamento_de_arquivos_grandes",
+      "target": "docs_06_chunks_quando_usar_chunks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L182",
+      "weight": 1.0,
+      "source": "docs_06_chunks_exemplo_visual",
+      "target": "docs_06_chunks_arquivo_grande_1000_linhas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "docs_06_chunks_exemplo_visual",
+      "target": "docs_06_chunks_consolidado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-CHUNKS.md",
+      "source_location": "L192",
+      "weight": 1.0,
+      "source": "docs_06_chunks_exemplo_visual",
+      "target": "docs_06_chunks_dividido_em_chunks_de_30",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_06_parsers",
+      "target": "docs_06_parsers_parsers_leitura_de_arquivos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "docs_06_parsers_parsers_leitura_de_arquivos",
+      "target": "docs_06_parsers_csv_parser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L114",
+      "weight": 1.0,
+      "source": "docs_06_parsers_parsers_leitura_de_arquivos",
+      "target": "docs_06_parsers_html_parser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "docs_06_parsers_parsers_leitura_de_arquivos",
+      "target": "docs_06_parsers_json_parser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_06_parsers_parsers_leitura_de_arquivos",
+      "target": "docs_06_parsers_lib_parsers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/06-PARSERS.md",
+      "source_location": "L165",
+      "weight": 1.0,
+      "source": "docs_06_parsers_parsers_leitura_de_arquivos",
+      "target": "docs_06_parsers_text_parser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_07_scrapers",
+      "target": "docs_07_scrapers_scrapers_cadeia_de_busca_multi_fonte",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "docs_07_scrapers_scrapers_cadeia_de_busca_multi_fonte",
+      "target": "docs_07_scrapers_amazon_scraper",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "docs_07_scrapers_scrapers_cadeia_de_busca_multi_fonte",
+      "target": "docs_07_scrapers_chain_scraper_cadeia_de_fallback",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "docs_07_scrapers_scrapers_cadeia_de_busca_multi_fonte",
+      "target": "docs_07_scrapers_kabum_scraper",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_07_scrapers_scrapers_cadeia_de_busca_multi_fonte",
+      "target": "docs_07_scrapers_lib_scrapers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "docs_07_scrapers_scrapers_cadeia_de_busca_multi_fonte",
+      "target": "docs_07_scrapers_mercado_livre_scraper",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRAPERS.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "docs_07_scrapers_scrapers_cadeia_de_busca_multi_fonte",
+      "target": "docs_07_scrapers_serpapi_scraper",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_07_scripts",
+      "target": "docs_07_scripts_scripts_geracao_e_execucao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L222",
+      "weight": 1.0,
+      "source": "docs_07_scripts_scripts_geracao_e_execucao",
+      "target": "docs_07_scripts_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_07_scripts_scripts_geracao_e_execucao",
+      "target": "docs_07_scripts_conceito",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L193",
+      "weight": 1.0,
+      "source": "docs_07_scripts_scripts_geracao_e_execucao",
+      "target": "docs_07_scripts_execucao_de_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "docs_07_scripts_scripts_geracao_e_execucao",
+      "target": "docs_07_scripts_exemplo_de_script_gerado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "docs_07_scripts_scripts_geracao_e_execucao",
+      "target": "docs_07_scripts_extracao_de_json_aninhado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "docs_07_scripts_scripts_geracao_e_execucao",
+      "target": "docs_07_scripts_extracao_de_scripts_para_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "docs_07_scripts_scripts_geracao_e_execucao",
+      "target": "docs_07_scripts_lib_ai_script_generator_rb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/07-SCRIPTS.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "docs_07_scripts_exemplo_de_script_gerado",
+      "target": "docs_07_scripts_ia_gera_para_csv_de_produtos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_08_skills",
+      "target": "docs_08_skills_skills_scripts_reutilizaveis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L206",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_app_models_extraction_script_rb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_app_models_skill_rb_atualizado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_app_services_ai_script_generator_rb_atualizado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L238",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_beneficios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_conceito",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_db_migrate_006_create_extraction_scripts_rb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_fluxo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L173",
+      "weight": 1.0,
+      "source": "docs_08_skills_skills_scripts_reutilizaveis",
+      "target": "docs_08_skills_reaproveitamento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "docs_08_skills_reaproveitamento",
+      "target": "docs_08_skills_cenario_1_mesmo_formato",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "docs_08_skills_reaproveitamento",
+      "target": "docs_08_skills_cenario_2_formato_parecido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/08-SKILLS.md",
+      "source_location": "L195",
+      "weight": 1.0,
+      "source": "docs_08_skills_reaproveitamento",
+      "target": "docs_08_skills_cenario_3_formato_novo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_09_database",
+      "target": "docs_09_database_database_migracoes_e_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_09_database_database_migracoes_e_schema",
+      "target": "docs_09_database_database_yml",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "docs_09_database_database_migracoes_e_schema",
+      "target": "docs_09_database_migracao_001_schemas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "docs_09_database_database_migracoes_e_schema",
+      "target": "docs_09_database_migracao_002_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "docs_09_database_database_migracoes_e_schema",
+      "target": "docs_09_database_migracao_003_skills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "docs_09_database_database_migracoes_e_schema",
+      "target": "docs_09_database_migracao_004_import_jobs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "docs_09_database_database_migracoes_e_schema",
+      "target": "docs_09_database_migracao_005_enrichment_caches",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L184",
+      "weight": 1.0,
+      "source": "docs_09_database_database_migracoes_e_schema",
+      "target": "docs_09_database_schema_rb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/09-DATABASE.md",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "docs_09_database_database_migracoes_e_schema",
+      "target": "docs_09_database_seeds_rb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_10_api",
+      "target": "docs_10_api_api_documentacao_completa",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_base_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L273",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_chat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L322",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L204",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_enriquecimento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L340",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_erros",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L160",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_importacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_schemas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L231",
+      "weight": 1.0,
+      "source": "docs_10_api_api_documentacao_completa",
+      "target": "docs_10_api_skills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "docs_10_api_schemas",
+      "target": "docs_10_api_deletar_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "docs_10_api_schemas",
+      "target": "docs_10_api_listar_schemas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "docs_10_api_schemas",
+      "target": "docs_10_api_mostrar_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "docs_10_api_dados",
+      "target": "docs_10_api_atualizar_registro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "docs_10_api_dados",
+      "target": "docs_10_api_criar_registro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "docs_10_api_dados",
+      "target": "docs_10_api_deletar_registro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L126",
+      "weight": 1.0,
+      "source": "docs_10_api_dados",
+      "target": "docs_10_api_estatisticas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "docs_10_api_dados",
+      "target": "docs_10_api_listar_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "docs_10_api_dados",
+      "target": "docs_10_api_mostrar_registro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "docs_10_api_importacao",
+      "target": "docs_10_api_importar_arquivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L179",
+      "weight": 1.0,
+      "source": "docs_10_api_importacao",
+      "target": "docs_10_api_preview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L206",
+      "weight": 1.0,
+      "source": "docs_10_api_enriquecimento",
+      "target": "docs_10_api_enriquecer_por_lote",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L212",
+      "weight": 1.0,
+      "source": "docs_10_api_enriquecimento",
+      "target": "docs_10_api_status_do_enriquecimento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L259",
+      "weight": 1.0,
+      "source": "docs_10_api_skills",
+      "target": "docs_10_api_atualizar_skill",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L239",
+      "weight": 1.0,
+      "source": "docs_10_api_skills",
+      "target": "docs_10_api_buscar_skills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L245",
+      "weight": 1.0,
+      "source": "docs_10_api_skills",
+      "target": "docs_10_api_criar_skill",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L265",
+      "weight": 1.0,
+      "source": "docs_10_api_skills",
+      "target": "docs_10_api_deletar_skill",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L233",
+      "weight": 1.0,
+      "source": "docs_10_api_skills",
+      "target": "docs_10_api_listar_skills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L296",
+      "weight": 1.0,
+      "source": "docs_10_api_chat",
+      "target": "docs_10_api_com_acao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L275",
+      "weight": 1.0,
+      "source": "docs_10_api_chat",
+      "target": "docs_10_api_enviar_mensagem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L324",
+      "weight": 1.0,
+      "source": "docs_10_api_config",
+      "target": "docs_10_api_providers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/10-API.md",
+      "source_location": "L331",
+      "weight": 1.0,
+      "source": "docs_10_api_config",
+      "target": "docs_10_api_serpapi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_11_jobs",
+      "target": "docs_11_jobs_jobs_background_processing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "docs_11_jobs_jobs_background_processing",
+      "target": "docs_11_jobs_config_sidekiq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "docs_11_jobs_jobs_background_processing",
+      "target": "docs_11_jobs_enrichmentjob",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_11_jobs_jobs_background_processing",
+      "target": "docs_11_jobs_estrutura",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "docs_11_jobs_jobs_background_processing",
+      "target": "docs_11_jobs_importjob",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "docs_11_jobs_jobs_background_processing",
+      "target": "docs_11_jobs_uso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11-JOBS.md",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "docs_11_jobs_jobs_background_processing",
+      "target": "docs_11_jobs_workers_sidekiq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_12_exemplos",
+      "target": "docs_12_exemplos_exemplos_de_uso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_exemplos_de_uso",
+      "target": "docs_12_exemplos_1_importar_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_exemplos_de_uso",
+      "target": "docs_12_exemplos_2_importar_csv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_exemplos_de_uso",
+      "target": "docs_12_exemplos_3_importar_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_exemplos_de_uso",
+      "target": "docs_12_exemplos_4_importar_texto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_exemplos_de_uso",
+      "target": "docs_12_exemplos_5_enriquecer_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_exemplos_de_uso",
+      "target": "docs_12_exemplos_6_usar_chat_ia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L177",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_exemplos_de_uso",
+      "target": "docs_12_exemplos_7_crud_de_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L196",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_exemplos_de_uso",
+      "target": "docs_12_exemplos_8_exportar_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_1_importar_json",
+      "target": "docs_12_exemplos_arquivo_produtos_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_1_importar_json",
+      "target": "docs_12_exemplos_consultar_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_1_importar_json",
+      "target": "docs_12_exemplos_importar_via_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_2_importar_csv",
+      "target": "docs_12_exemplos_arquivo_produtos_csv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_2_importar_csv",
+      "target": "docs_12_exemplos_importar_via_api_53",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_2_importar_csv",
+      "target": "docs_12_exemplos_preview_antes_de_importar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_3_importar_html",
+      "target": "docs_12_exemplos_arquivo_tabela_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_3_importar_html",
+      "target": "docs_12_exemplos_importar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_4_importar_texto",
+      "target": "docs_12_exemplos_arquivo_dados_txt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_4_importar_texto",
+      "target": "docs_12_exemplos_importar_119",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/12-EXEMPLOS.md",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "docs_12_exemplos_6_usar_chat_ia",
+      "target": "docs_12_exemplos_com_filtro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_13_melhorias",
+      "target": "docs_13_melhorias_melhorias_estrutura_do_projeto_e_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L644",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_melhorias_estrutura_do_projeto_e_design",
+      "target": "docs_13_melhorias_comandos_para_comecar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L471",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_melhorias_estrutura_do_projeto_e_design",
+      "target": "docs_13_melhorias_css_do_tema_excel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L688",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_melhorias_estrutura_do_projeto_e_design",
+      "target": "docs_13_melhorias_decisoes_de_arquitetura",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L154",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_melhorias_estrutura_do_projeto_e_design",
+      "target": "docs_13_melhorias_design_inspirado_no_excel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_melhorias_estrutura_do_projeto_e_design",
+      "target": "docs_13_melhorias_estrutura_completa_do_projeto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L382",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_melhorias_estrutura_do_projeto_e_design",
+      "target": "docs_13_melhorias_mdi_icons",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L205",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_design_inspirado_no_excel",
+      "target": "docs_13_melhorias_componentes_de_ui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L171",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_design_inspirado_no_excel",
+      "target": "docs_13_melhorias_paleta_de_cores_excel_inspired",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_design_inspirado_no_excel",
+      "target": "docs_13_melhorias_principios_de_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L282",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_componentes_de_ui",
+      "target": "docs_13_melhorias_tabela_estilo_excel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L207",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_componentes_de_ui",
+      "target": "docs_13_melhorias_toolbar_estilo_excel_ribbon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L436",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_mdi_icons",
+      "target": "docs_13_melhorias_css_dos_icones",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L410",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_mdi_icons",
+      "target": "docs_13_melhorias_icones_principais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L384",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_mdi_icons",
+      "target": "docs_13_melhorias_instalacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/13-MELHORIAS.md",
+      "source_location": "L396",
+      "weight": 1.0,
+      "source": "docs_13_melhorias_mdi_icons",
+      "target": "docs_13_melhorias_uso_no_html",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
